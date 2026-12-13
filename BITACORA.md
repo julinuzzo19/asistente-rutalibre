@@ -26,7 +26,8 @@ decisiones de arquitectura, en `docs/decisiones/`.
 | Manuales en Markdown y PDF generados por un script | El PDF da el número de página para citar; el Markdown se revisa y se corrige mejor | Editar los PDF a mano |
 | Artículos numerados | Permiten cortar el texto por artículo | Texto corrido |
 | Cargo por baja de 2 semanas o 1, según permanencia y aviso | Premia permanecer y avisar, sin cargos desproporcionados | Cobrar todo lo que falta de la permanencia |
-| Librería `openai` con un modelo local; el proveedor se cambia por configuración | Desarrollar sin costo y poder pasar a un modelo pago sin tocar código. El docente aceptó el modelo local | Usar sólo los modelos pagos de OpenAI |
+| LLM `openai/gpt-oss-120b` en Groq, con la librería `openai`; URL, clave y modelo salen de `.env` | Ya se usó en el trabajo anterior y no exige placa de video. El mismo adaptador sirve para un modelo local o uno pago de OpenAI | Modelo local de 9B como opción por defecto |
+| Embeddings `BAAI/bge-m3` locales | Multilingüe y ya probado con documentos en español; no se encontraron embeddings en la lista de modelos de Groq | `text-embedding-3-small`, pago |
 | Estructura de carpetas de la consigna: `domain/`, `application/`, `adapters/`, `config.py` | Separa las reglas de la tecnología | Organizar por tipo de archivo |
 
 ## Fuera de alcance
