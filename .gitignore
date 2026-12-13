@@ -1,0 +1,32 @@
+# Secretos: sólo se versiona la plantilla sin valores
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+
+# Tests y lint
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Índices y checkpoints: se regeneran
+artifacts/
+
+# Archivos temporales de SQLite
+*.db-wal
+*.db-shm
+*.db-journal
+
+# Editor y sistema operativo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
